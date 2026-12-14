@@ -76,5 +76,31 @@
     "sourceUrl": "https://www.robe.cz/robin-gigapointe",
     "confidence": "medium",
     "note": "IP65 beam/spot hybrid with LSW-3 350W white laser source (7000K). Mode 1 is MegaPointe-compatible; verify exact personality against the manual."
+  },
+  {
+    "mfr": "Clay Paky",
+    "model": "Midi-B FX",
+    "type": "Moving Head",
+    "modes": [
+      {
+        "name": "23-channel",
+        "count": 23
+      },
+      {
+        "name": "30-channel",
+        "count": 30
+      },
+      {
+        "name": "43-channel",
+        "count": 43
+      },
+      {
+        "name": "70-channel",
+        "count": 70
+      }
+    ],
+    "sourceUrl": "https://www.claypaky.it/products/midi-b-fx/",
+    "confidence": "high",
+    "note": "Zoom wash (4°–50°): 19x 40W Osram RGBW LEDs plus 5 independently controlled RGB LED rings on the face for eye-candy effects. CTO 2500–8000K, IP20. Swapping the top hat turns it back into a standard Midi-B."
   }
 ]
