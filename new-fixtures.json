@@ -102,5 +102,19 @@
     "sourceUrl": "https://www.claypaky.it/products/midi-b-fx/",
     "confidence": "high",
     "note": "Zoom wash (4°–50°): 19x 40W Osram RGBW LEDs plus 5 independently controlled RGB LED rings on the face for eye-candy effects. CTO 2500–8000K, IP20. Swapping the top hat turns it back into a standard Midi-B. Ethan runs it in 30-channel mode."
+  },
+  {
+    "mfr": "Robe",
+    "model": "Robin iBolt",
+    "type": "Moving Head",
+    "modes": [
+      {
+        "name": "Mode 1 (Standard 16-bit)",
+        "count": 37
+      }
+    ],
+    "sourceUrl": "https://www.robe.cz/res/downloads/dmx_charts/Robin_iBolt_DMX_charts.pdf",
+    "confidence": "high",
+    "note": "IP65 long-throw beam with an LSW-5 500W white laser source and a 0.4°–8° zoom. It has only one DMX mode (37 channels), so it always runs in 37-channel mode."
   }
 ]
