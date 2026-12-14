@@ -116,5 +116,27 @@
     "sourceUrl": "https://www.robe.cz/res/downloads/dmx_charts/Robin_iBolt_DMX_charts.pdf",
     "confidence": "high",
     "note": "IP65 long-throw beam with an LSW-5 500W white laser source and a 0.4°–8° zoom. It has only one DMX mode (37 channels), so it always runs in 37-channel mode."
+  },
+  {
+    "mfr": "Elation",
+    "model": "ZCL 360 Bar",
+    "type": "Moving Head",
+    "modes": [
+      {
+        "name": "Basic",
+        "count": 19
+      },
+      {
+        "name": "Standard",
+        "count": 21
+      },
+      {
+        "name": "Extended",
+        "count": 37
+      }
+    ],
+    "sourceUrl": "https://www.elationlighting.eu/zcl-360-bar",
+    "confidence": "medium",
+    "note": "Moving batten with 5x 60W RGBW LEDs, 4°–44° zoom and continuous 360° pan/tilt; IP30; discontinued. Elation lists Basic/Standard/Extended and 19/21/37 channels but doesn't pair them, so the mode-to-count mapping is inferred. Confirm on your console."
   }
 ]
